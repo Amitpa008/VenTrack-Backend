@@ -1,0 +1,33 @@
+{
+  "name": "vendortrack-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test/backend-foundation.test.js && node test/auth.test.js && node test/auth-reset-invite.test.js && node test/auth-mfa.test.js && node test/permissions.test.js && node test/vendor-site.test.js && node test/submission.test.js && node test/document.test.js && node test/deficiency-risk.test.js && node test/dashboard-reports.test.js && node test/evidence-pack.test.js && node test/user-settings.test.js && node test/audit-log.test.js && node test/notification-jobs.test.js && node test/security-hardening.test.js",
+    "setup:local-env": "node scripts/generate-local-env.js",
+    "seed:local": "node scripts/seed-local.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
